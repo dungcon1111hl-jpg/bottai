@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local databases, caches & downloads
+data/
+downloads/
+*.db
+*.db-wal
+*.db-shm
+
+# Large local binary (>100MB GitHub limit)
+ffmpeg.exe
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
